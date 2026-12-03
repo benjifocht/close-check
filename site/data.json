@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": "2026-11-28T02:05:56.849Z",
+ "updatedAt": "2026-12-03T15:58:22.689Z",
  "stocks": {
   "AAPL": {
    "ticker": "AAPL",
@@ -312,7 +312,14 @@
      "close": 358.54001,
      "volume": 21599470
     }
-   ]
+   ],
+   "live": {
+    "date": "2026-12-03",
+    "price": 344.62,
+    "volume": 447952,
+    "prevClose": 350.95001,
+    "fetchedAt": "2026-12-03T15:58:22.689Z"
+   }
   },
   "NVDA": {
    "ticker": "NVDA",
@@ -631,10 +638,18 @@
     "volumeMultiple": 1.5,
     "risk": "balanced",
     "date": "2026-11-13"
+   },
+   "live": {
+    "date": "2026-12-03",
+    "price": 151.025,
+    "volume": 2235717,
+    "prevClose": 151.72,
+    "fetchedAt": "2026-12-03T15:58:22.689Z"
    }
   }
  },
+ "seeded": false,
  "notified": {
-  "morning": "2026-11-04"
+  "morning": "2026-12-03"
  }
 }
